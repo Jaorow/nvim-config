@@ -17,6 +17,12 @@ Personal Neovim setup powered by [lazy.nvim](https://github.com/folke/lazy.nvim)
 brew install neovim
 ```
 
+## Install Neovim (Debian)
+
+```sh
+sudo apt install neovim
+```
+
 ## Install This Config
 
 Clone into your Neovim config directory (`~/.config/nvim`):
